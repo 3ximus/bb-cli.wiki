@@ -17,7 +17,6 @@ Bitbucket cli to interact with bitbucket.org
 
 * [bb auth](bb_auth.md)	 - Authentication settings and configuration
 * [bb completion](bb_completion.md)	 - Generate the autocompletion script for the specified shell
-* [bb doc](bb_doc.md)	 - Generate documentation
 * [bb environment](bb_environment.md)	 - Manage environments [env]
 * [bb issue](bb_issue.md)	 - Manage issues / jira tickets
 * [bb pipeline](bb_pipeline.md)	 - Manage pipelines [pipe]
